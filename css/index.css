@@ -1,0 +1,271 @@
+/* --------------- General Style ------------------ */
+
+
+body { 
+font-family: "Poppins", sans-serif;
+}
+
+h1, h2, h3, h4, h5
+{font-family: "Montserrat", sans-serif;
+font-weight: 900;}
+
+.container{width: 80%;}
+
+/* ================================================================ */
+/* =================== START HEADER ====================== */
+#header{background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6) ), url(../images/bg.jpg) ;
+background-position: center top;
+background-size: cover;}
+
+.hello{font-size: 50px;}
+.I{font-size: 60px;}
+.animation{font-size: 60px;}
+.social-icons i{color: white;
+}
+.icon-bg{width: 35px;
+height: 35px;
+background-color:rgba(0, 0, 0, 0.3);
+border-radius: 50%;
+line-height: 35px;}
+/* ==================== END HEADER ====================== */
+/* ============--====== START ABOUT ===================== */
+.left-card-img::after{
+content: "";
+width: 60%;
+height: 70%;
+position: absolute;
+left: 18px;
+top: 145px;
+background-image: url(../images/dots.png);
+background-repeat: repeat;
+z-index: -1;}
+
+
+
+.about-p{font-size: 15px;
+line-height: 24px;}
+
+.progress-bar h6{font-size: 13px;
+font-weight: 500;
+font-family: "Montserrat", sans-serif;}
+
+.progress-bar{padding: 0px 2px 7px;
+border-radius: 5px;
+}
+
+.web-des::after{
+content: "95%";
+color: white;
+position: absolute;
+right: 40px;
+}
+.branding::after{
+content: "80%";
+color: white;
+position: absolute;
+right: 140px; 
+}
+.develop:after{
+content: "90%";
+color: white;
+position: absolute;
+right: 80px;
+}
+
+.btn-secondary{
+    background-color: white ;
+}
+.btn-primary{
+background-color:black ;
+color: white ;
+border: none;
+}
+.btn-primary:hover{
+background-color:white ;
+color: black ;
+border: 1px solid black;
+}
+.btn-secondary{
+background-color:white  ;
+color: black ;
+}
+.btn-secondary:hover{
+background-color:black !important ;
+color: white ;
+}
+.shadow-progress{box-shadow: inset -5px 5px 5px  rgba(0, 0, 0, 0.1);
+border-radius: 4px;}
+
+/* ============--====== END ABOUT ====================== */
+/* ==================== START SERVISEC ================= */
+#services{background-color:#F7F7F7 ;}
+.services-text{position: relative;}
+
+.services1::after{content: "";
+width: 200px;
+height: 20px;
+background-image: url(../images/dots.png);
+position: absolute;
+top: 35px;
+left: 490px;}
+
+.card-item1{font-size: 30px;
+box-shadow: 0px 13px 8px -10px rgba(0, 0, 0, 0.1);}
+.card-item1 .inner{border-radius: 5px;}
+
+.icon1{width: 70px;
+height: 70px;
+border-radius: 50%;
+line-height: 70px;
+background-color: #f4f4f4;
+transition: all .5s;}
+
+.card-item1:hover .icon1{background-color: black;
+color: white;}
+
+.para-text p{font-size: 14px;}
+/* ================== END SERVICES ===================== */
+/* ================= START WORKS =================== */
+
+.layer{
+background-color: rgba(255, 255, 255, 0.9);
+position: absolute;
+top: 10px;
+left: 10px;
+right: 10px;
+bottom: 10px;
+transform: translateY(105%);
+transition: transform ;
+transition-duration: .5s;
+transition-timing-function: linear;
+}
+
+.card-item2:hover .layer{transform: translateY(0);
+}
+
+.icon2{color: white;
+width: 30px;
+height: 30px;
+border-radius: 50%;
+line-height: 30px;
+background-color:black ;}
+
+.icon2:hover{
+background-color: white;
+border: 1px solid black;
+color: black;}
+
+/* =================== END WORKS ================= */
+/* ================ START TESTIMONIAL =============== */
+#clients{background-color:#F7F7F7 ;}
+.slider-img img{width: 100px;
+height: 100px;
+border-radius: 50%;}
+
+.test-h{font-family:'Montserrat',
+sans-serif; }
+.test-span{font-family: "Poppins", sans-serif;
+font-size: 12px;
+font-weight: 600;}
+
+.services2::after{content: "";
+width: 255px;
+height: 20px;
+background-image: url(../images/dots.png);
+position: absolute;
+top: 85px;
+left: 462px;}
+
+.carousel-indicators [data-bs-target]{width: 10px;
+height: 10px;
+border-radius: 50%;}
+
+.button:hover .bg-dark{background-color: #869791;}
+/* =============== END TESTIMONIAL =================== */
+/* =============== START COUNTER ===================== */
+
+.numbers{
+letter-spacing: normal;
+font-weight: 900;
+}
+
+.counter-p{font-weight: 600;
+letter-spacing: normal;}
+/* ============= END COUNTER ======================= */
+/* ============ START OUR TEAM ===================== */
+#team{background-color:#F7F7F7;}
+.bg-team{background-color:#5B5B5B;
+border-radius: 0 0 3% 3%;}
+
+.icon3{color: white;
+font-size: 25px;
+width: 40px;
+height: 40px;
+border-radius: 50%;
+background-color:black ;}
+
+.icon3:hover{
+background-color: white;
+border: 2px solid black;
+color: black;}
+
+.wrap:hover img{transform: scale(1.2);}
+.card-item5 img{transition-duration: .5s;
+transition-timing-function: ease;}
+
+.wrap{overflow: hidden;}
+
+
+.layer2{
+background-color: rgba(255, 255, 255, 0.9);
+position: absolute;
+top: 10px;
+left: 10px;
+right: 10px;
+bottom: 115px;
+transform:rotatey(180deg) scale(.5);
+transition-duration: .4s;
+transition-timing-function: linear;
+opacity: 0;
+transition: transform 0.6 ease , opacity 0.6 ease;
+}
+
+.card-item5:hover .layer2{transform:rotatey(0deg) scale(1);
+opacity: 1;}
+/* =============== END OUR TEAM ===================== */
+/* ======== START CONTACT US ====================== */
+/* ============= END CONTACT US ===================*/
+
+.icon6{font-size: 20px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+width: 55px;
+height: 55px;
+border-radius: 50%;
+background-color: #F4F4F4;
+transition: all .5s;
+color: black;
+}
+
+.icon6:hover{background-color: black;
+color: white;}
+
+
+.last-p{font-family: "Montserrat", sans-serif;}
+
+.bgcolor{
+    background-color:#F4F4F4 ;
+}
+.last-btn{
+    position: absolute;
+    right: 90%;
+    bottom: -4;
+}
+
+/* =========== START FOOTER ====================== */
+.footer span{color: #748182;}
+/*  ============ END FOOTER ====================== */
+
+

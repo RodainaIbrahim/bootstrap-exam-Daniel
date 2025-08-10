@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Exam - Daniel</title>
+
+    <link rel="shortcut icon" href="images/favicon.ico">
+
+    <!-- 1- link font family  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- 2- link font awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <!-- 3- link Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- 4- link Css -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="nav">
+
+    <!-- START NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white fixed-top">
+        <div class="container">
+            <h1>
+            <a class="navbar-brand fs-5  fw-bold "  href="#">DANIELS</a>
+            </h1>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto" id="nav">
+                <li class="nav-item px-3">
+                <a class="home nav-link active text-black " aria-current="page" href="#header">Home</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="about nav-link text-black" href="#about">About</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="services nav-link text-black" href="#services">Services</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="works nav-link text-black" href="#works">Works</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="clients nav-link text-black" href="#clients">Clients</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="team nav-link text-black" href="#team">Team</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="contact nav-link text-black" href="#contact">Contact</a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+    <!-- END NAVBAR -->
+
+
+    <!-- START HEADR -->
+    <div id="header" class="vh-100 d-flex justify-content-center align-items-center">
+        <div class="container">
+            <div class="header-content text-center">
+                <h5 class=" hello text-white  fw-bolder mb-5">Hello</h5>
+                <div class="d-inline-flex align-items-baseline gap-2 ">
+                <span class="I  text-white fw-lighter ">I Am </span>
+                <h2 id="animation" class="animation text-white fw-normal"></h2>
+                <p><span id="typed-output"></span></p>
+                </div>
+                
+                <div class="social-icons mt-4 d-flex align-items-center justify-content-center">
+                    
+                    
+                    <a class=" icon-bg text-decoration-none mx-1" href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    
+                    
+                    <a class=" icon-bg text-decoration-none mx-1" href=""><i class="fa-brands fa-twitter"></i></a>
+                    
+                    <a class="icon-bg text-decoration-none mx-1" href=""><i class="fa-brands fa-linkedin-in"></i></a>
+                    
+                    <a class="icon-bg text-decoration-none mx-1" href=""><i class="fa-brands fa-behance"></i></a>
+                    
+                    <a class="icon-bg text-decoration-none mx-1" href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+        </div>
+
+    </div>
+    </div>
+    <!-- END HEADER -->
+
+
+    <!-- START ABOUT -->
+    <div id="about"> 
+        <div class="container">
+            <div class="row g-0">
+
+                <div class=" left-card-item col-sm-12 col-md-6">
+                        <div class="inner ">
+                            <div class="left-card-img position-relative">
+                            <img class="w-75 my-5 ps-5 " src="images/hero.jpg" alt="hero">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-card-item col-sm-12 col-md-6">
+                        <div class="inner">
+                            
+                            <h3 class="fs-3 fw my-5">About Me.</h3>
+                            <span class="text-secondary">UI / UX DESIGNER & WEB DEVELOPER</span>
+
+                            <p class="about-p text-secondary pt-3">I am <span class="fw-bolder text-secondary">Jerry Daniels</span> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever It has survived not only five centuries, but also the leap into electronic but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing</p>
+                        </div>
+                        <div class="progress-bar">
+                                    <div class="progress position-relative web-des  mt-4 shadow-progress" role="progressbar" aria-label="Example 20px high" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="height: 20px">
+                                    <div class="progress-bar bg-black h-100" style="width: 95%"></div> <h6 class="text-white position-absolute  ps-3 mt-1">Web Design</h6>
+                                    </div>
+
+                                    <div class="progress position-relative branding mt-4 shadow-progress" role="progressbar" aria-label="Example 20px high" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="height: 20px">
+                                    <div class="progress-bar bg-black h-100" style="width: 80%"></div> <h6 class="text-white position-absolute  ps-3 mt-1">Branding</h6>
+                                    </div>
+
+                                    <div class="progress position-relative develop mt-4 shadow-progress" role="progressbar" aria-label="Example 20px high" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="height: 20px">
+                                    <div class="progress-bar bg-black h-100 " style="width: 90%"></div> <h6 class="text-white position-absolute  ps-3 mt-1 ">Development</h6>
+                                    </div>
+                        </div>
+                        <div class="two-buttons pt-5">
+                            <button type="button"  class="btn btn-primary fw-light px-4" >Download C.V</button>
+                            <button type="button" class="btn btn-secondary fw-light px-4">contact Me</button>
+
+                    </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- END ABOUT -->
+
+
+    <!-- START SERVICES -->
+    <div id="services" class="py-5 my-5">
+        <div class="container">
+            <div class="text-center services-text">
+                <h3 class="services1 fs-1 mt-5 mb-5">Services.</h3>
+            </div>
+
+            <div class="row g-4  mt-5">
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-laptop "></i></div>
+                <div class="para-text  text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Web Design</h6>
+                    <p class=" text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-bullhorn"></i></div>
+                <div class="para-text  text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Branding</h6>
+                    <p class=" text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-umbrella"></i></div>
+                <div class="para-text  text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Development</h6>
+                    <p class=" text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-regular fa-gem"></i></div>
+                <div class="para-text  text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Creative Design</h6>
+                    <p class=" text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-desktop"></i></div>
+                <div class="para-text  text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Fully Responsive</h6>
+                    <p class="text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+
+                <div class="card-item1 col-sm-12 col-md-4 ">
+                <div class="inner bg-white p-5">
+                <div class="icon1 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-camera"></i></div>
+                <div class="para-text text-center pt-4">
+                    <h6 class="fw-bolder fs-5">Retina Ready</h6>
+                    <p class="text-secondary">Lorem Ipsum is simply dummy text of the Lorem Ipsum has been the industry's standard dummy text ever</p>
+                </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- END SERVICES -->
+
+<!-- START PORTFOLIO -->
+    <div id="works">
+        <div class="container">
+            <div class="text-center services-text">
+                <h3 class="services1 fs-1 mt-5 mb-5">Portfolio.</h3>
+            </div>
+            <div>
+                <ul class="nav nav-underline d-flex justify-content-center align-items-center">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="All" href="#all">All</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="Brand" href="#">Brand</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="Design" href="#">Design</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="Graphic" href="#">Graphic</a>
+                    </li>
+                    </ul>
+            </div>
+        <div  id="all" class="row g-4 my-5">
+
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative overflow-hidden d-inline-block">
+                    <img class="w-100 d-inline-block" src="images/portfolio/1.jpg" alt="portfolio1">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2 fa-solid fa-link-slash " ></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus " ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative overflow-hidden d-inline-block">
+                    <img class="w-100 d-inline-block" src="images/portfolio/2.jpg" alt="portfolio2">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2 fa-solid fa-link-slash " ></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus " ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative d-inline-block overflow-hidden">
+                    <img class="w-100 d-inline-block" src="images/portfolio/3.jpg" alt="portfolio3">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2 fa-solid fa-link-slash "></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus" ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative overflow-hidden d-inline-block">
+                    <img class="w-100 d-inline-block" src="images/portfolio/4.jpg" alt="portfolio4">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2 fa-solid fa-link-slash " ></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus " ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative overflow-hidden d-inline-block">
+                    <img class="w-100 d-inline-block" src="images/portfolio/5.jpg" alt="portfolio5">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2 fa-solid fa-link-slash " ></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus "></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card-item2 col-sm-6 col-md-4">
+                <div class=" inner position-relative overflow-hidden d-inline-block">
+                    <img class="w-100 d-inline-block" src="images/portfolio/6.jpg" alt="portfolio6">
+                    <div class="layer text-center">
+                        <h4 class="mt-5 pt-5">WEB DESIGN</h4>
+                        <div class="my-5">
+                        <i class="icon2  fa-solid fa-link-slash" ></i>
+                        <i class="icon2 fa-solid fa-magnifying-glass-plus" ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </div>
+<!-- END PORTFOLIO -->
+
+<!-- start testomonial -->
+    <div id="clients">
+        <div class="container">
+            <div class="text-center services-text">
+                <h3 class="services2 fs-1 mt-5 mb-5 pt-5 ">Testimonial.</h3>
+            </div>
+
+            
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+    <div class="carousel-item active">
+        <div class="slider p-5">
+            <div class="container-fluid">
+
+                    <div class="w-100 mx-auto p-5 text-center">
+                        <div class="slider-img pt-5"><img src="images/1_New1.jpg" alt="testimonial-2"></div>
+                        <div class="py-4">
+                            <p class=" pt-3 lead text-secondary fs-6 fw-normal">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo dolorum animi minima minus itaque facere fugit ipsa. Distinctio numquam libero deleniti. Harum tempore maxime ab?
+                            </p>
+                            <h6 class="test-h fs-6  fw-semibold text-dark">
+                            Alex Smith
+                        </h6>
+                            <div>
+                            <span class="test-span text-secondary ">Envato customer</span>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+    </div>
+    </div>
+
+
+    <div class="carousel-item">
+        <div class="slider p-5">
+            <div class="container-fluid">
+
+                    <div class="w-100 mx-auto p-5 text-center">
+                        <div class="slider-img pt-5"><img src="images/1_New1.jpg" alt="testimonial-2"></div>
+                        <div class="py-4">
+                            <p class="pt-3 lead text-secondary fs-6 fw-normal">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo dolorum animi minima minus itaque facere fugit ipsa. Distinctio numquam libero deleniti. Harum tempore maxime ab?
+                            </p>
+                            <h6 class="test-h fs-6  fw-semibold text-dark">
+                            Alex Smith
+                            </h6>
+                            <div>
+                            <span class="test-span text-secondary ">Envato customer</span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="carousel-item">
+        <div class="slider p-5">
+            <div class="container-fluid">
+
+                    <div class="w-100 mx-auto p-5 text-center">
+                        <div class="slider-img pt-5"><img src="images/1_New1.jpg" alt="testimonial-2"></div>
+                        <div class="py-4">
+                            <p class="pt-3 lead text-secondary fs-6 fw-normal">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo dolorum animi minima minus itaque facere fugit ipsa. Distinctio numquam libero deleniti. Harum tempore maxime ab?
+                            </p>
+                            <h6 class="test-h fs-6  fw-semibold text-dark">
+                            Alex Smith
+                            </h6>
+                            <div>
+                            <span class="test-span text-secondary ">Envato customer</span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+
+                        <div class="carousel-indicators position-static pb-5">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class=" bg-dark" aria-current="true"  aria-label="Slide 1"  ></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2" class="bg-dark"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3" class="bg-dark"></button>
+                        </div>
+        </div>
+    </div>
+<!-- END TESTEMONIAL -->
+
+
+    <!-- START COUNTER -->
+    
+    <div id="counter">
+        <div class="container">
+            <div class="row py-5 attach ">
+
+                <div class="card-item2 col-md-3 pt-5 pb-5 mb-5">
+                <div class="inner4  pt-5">
+                    <div class="icon4 fs-2 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-people-group"></i></div>
+                    <div class="text-center pt-2 ">
+                    <h3 class="numbers fs-2 text-dark">850</h3>
+                    <p class="counter-p fs-6 text-secondary">Happy Customers</p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="card-item2 col-md-3 pt-5 pb-5 mb-5">
+                <div class="inner4 pt-5">
+                    <div class="icon4 fs-2 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-thumbs-up"></i></div>
+                    <div class="text-center pt-2 ">
+                    <h3 class="numbers fs-2 text-dark ">230</h3>
+                    <p class="counter-p fs-6 text-secondary">Complete Projects</p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="card-item2 col-md-3 pt-5 pb-5 mb-5">
+                <div class="inner4 pt-5">
+                    <div class="icon4 fs-2 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-bullhorn"></i></div>
+                    <div class="text-center pt-2"> 
+                    <h3 class="numbers fs-2 text-dark">9450</h3>
+                    <p class="counter-p fs-6 text-secondary">Lines Of Code</p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="card-item2 col-md-3 pt-5 pb-5 mb-5">
+                <div class="inner4 pt-5">
+                    <div class="icon4 fs-2 m-auto d-flex align-items-center justify-content-center"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                    <div class="text-center pt-2">
+                    <h3 class="numbers fs-2 text-dark">780</h3>
+                    <p class="counter-p fs-6 text-secondary">Files Downloaded</p>
+                    </div>
+                </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- END COUNTER -->
+
+    <!--  START OUR TEAM -->
+    <div id="team" class="pb-5">
+        <div class="container">
+            <div  class="text-center services-text">
+                <h3 class="services2 fs-1 pt-5 mb-5">Our team.</h3>
+            </div>
+            <div class="row">
+
+                    <div class="card-item5 col-sm-6 col-md-4 ">
+                            <div class="inner position-relative">
+                                <div>
+                                    <div class="wrap"><img class="w-100" src="images/1.jpg" alt="team1"></div>
+                                    <div class="layer2 text-center">
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-facebook-f"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-twitter"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-pinterest-p"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                    <div class="bg-team text-center  text-white py-3 px-5">
+                                        <h4 class=" fs-3 fw-medium">John Doe</h4>
+                                        <h5 class=" fs-5 fw-bold">FRONT-END DEVELOPER</h5>
+                                    </div>
+                                </div>
+                                </div>
+                    </div>
+
+                    <div class="card-item5  col-sm-6 col-md-4">
+                            <div class="inner position-relative">
+                                <div>
+                                    <div class="wrap"><img class="w-100" src="images/2.jpg" alt="team1"></div>
+                                    <div class="layer2 text-center">
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-facebook-f"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-twitter"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-pinterest-p"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                    <div class="bg-team text-center  text-white py-3 px-5">
+                                        <h4 class=" fs-3 fw-medium">Dave Wood</h4>
+                                        <h5 class=" fs-5 fw-bold">Back-End Developer</h5>
+                                    </div>
+                                </div>
+                                </div>
+                    </div>
+
+                    <div class="card-item5 col-sm-6 col-md-4">
+                            <div class="inner position-relative">
+                                <div>
+                                    <div class="wrap"><img class="w-100" src="images/1.jpg" alt="team1"></div>
+                                    <div class="layer2 text-center">
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-facebook-f"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-twitter"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-pinterest-p"></i></a>
+                                        <a class="icon3" href=""><i class="my-5 py-5 fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                    <div class="bg-team text-center  text-white py-3 px-5">
+                                        <h4 class=" fs-3 fw-medium">Claire Chedd</h4>
+                                        <h5 class=" fs-5 fw-bold">BACK-END DEVELOPER</h5>
+                                    </div>
+                                </div>
+                                </div>
+                    </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- END OUR TEAM -->
+
+    <!-- START CONRTACT US -->
+    <div id="contact">
+        <div class="container">
+            <div  class="text-center services-text">
+                <h3 class="services2 fs-1 pt-5 my-5">Contact us.</h3>
+            </div>
+
+            <div class=" d-flex justify-content-center align-items-center me-5">
+                <div class="p-5">
+                    <div class="icon6 ">
+                    <a><i class="fa-solid fa-location-arrow"></i></a>
+                    </div>
+                    <h6 class="pt-3 fw-bold last-p">Address</h6>
+                    <p class="text-secondary">6834 Hollywood Blvd - Los Angeles CA</p>
+                </div>
+
+                <div class="p-5">
+                    <div class="icon6">
+                    <a><i class="fa-solid fa-envelope fa-xl"></i></a>
+                    </div>
+                    <h6 class="pt-3 fw-bold last-p">Email</h6>
+                    <p class="text-secondary">Support@website.com</p>
+                </div>
+
+                <div class="p-5 ">
+                    <div class="icon6" >
+                    <a><i class="fa-solid fa-phone fa-xl"></i></a>
+                    </div>
+                    <h6 class="pt-3 fw-bold last-p">Phone</h6>
+                    <p class="text-secondary"> +20 010 2517 8918</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="p-5">
+                    <form class="row g-4 text-center p-5">
+                    <div class="col-md-6">
+            <input type="text" class="form-control bgcolor" id="name" required placeholder="Name">
+                    </div>
+                    <div class="col-md-6">
+            <input type="text" class="form-control bgcolor" id="E-mail" required placeholder="E-mail">
+                    </div>
+                    <div col-md-12>
+                    <textarea class="form-control bgcolor " id="Message" rows="3" placeholder="Message"></textarea>
+                    </div>
+                    <div class="position-relative">
+                    <button type="button"  class="btn btn-primary fw-light px-4 last-btn" >submit</button>
+                    </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- END CONTACT US -->
+
+    <!-- START FOOTER -->
+    <div id="footer" class="h-75">
+        <div class="container-fluid bg-black pt-5 pb-5">
+            <p class="text-center">Copy Right 2018 © By Daniels All Rights Reserved</p>
+        </div>
+    </div>
+    <!-- END FOOTER -->
+
+
+
+
+
+
+
+
+
+<!-- 6- LINK TYPED JS -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script >
+    var typed = new Typed('#animation', {
+    strings: [ ' Developer' , 'Desginer', 'Larry Daniels',],
+    typeSpeed: 80,
+    backSpeed: 80,
+    backdelay:1500,
+    loop: true,
+    showCursor:true ,
+    cursorChar: '|',
+    autoInsertCss:true});
+    
+    </script>
+
+
+    <!-- 5- link bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
